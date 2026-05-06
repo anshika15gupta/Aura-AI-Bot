@@ -1,0 +1,60 @@
+## Logs
+logs
+*.log
+npm-debug.log*
+
+## Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+## Dependency directories
+node_modules/
+jspm_packages/
+
+## Optional npm cache directory
+.npm
+
+## Optional eslint cache
+.eslintcache
+
+## Build directories
+/dist
+/build
+/out
+/bin
+/obj
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Database
+*.db
+*.sqlite
+*.sqlite3
+
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+
+## Testing
+coverage/
+.nyc_output/
+
+## Production
+npm-error.log
